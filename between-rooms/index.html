@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; media-src 'self' blob:; connect-src 'self' blob:">
+    <meta name="referrer" content="no-referrer">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>between rooms</title>
+    <link rel="icon" href="data:," />
+    <script type="module" crossorigin src="./assets/index-B-hmqk5R.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DDgdAon0.css">
+  </head>
+  <body>
+    <main id="viewport" aria-label="3D bedroom"></main>
+    <header>
+      <h1>
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10" /></svg
+        >between rooms
+      </h1>
+      <nav aria-label="Room tools">
+        <button data-panel="furnish" class="furnish" aria-label="Arrange" aria-pressed="false" title="Arrange">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M3 12h18m-9-9v18M6 9l-3 3 3 3m12-6 3 3-3 3M9 6l3-3 3 3m-6 12 3 3 3-3" />
+          </svg>
+        </button>
+        <button id="style-toggle" popovertarget="style-popover" aria-label="Room style" title="Room style">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M14 3a9.2 9.2 0 1 0-2 18c2 0 2.7-1.4 2-2.9-.9-1.9.2-3.5 2.3-3.5H18c5.8 0 4.2-10.1-4-11.6Z" />
+            <path stroke-width="2.6" d="M6.7 13h.01M8.2 8.5h.01M12.5 6.8h.01M16.9 9h.01" />
+          </svg>
+        </button>
+        <button id="window-toggle" aria-label="Open window" title="Open window" aria-pressed="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M2 20h20M4 20V4h16v16M12 4v16" />
+            <path class="pane-closed" d="M15 11v3" />
+            <path class="pane-open" d="m20 4-5 3v10l5 3" />
+          </svg>
+        </button>
+        <button id="sound" aria-label="Mute sound" aria-pressed="true" title="Sound on">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M3 9h4l5-4v14l-5-4H3Z" />
+            <path class="waves" d="M16 8q4 4 0 8M19 5q7 7 0 14" />
+            <path class="mute" d="m16 9 6 6m0-6-6 6" />
+          </svg>
+        </button>
+        <button id="lamps" aria-label="Lamps" title="Lamps">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M8 3h8l5 11H3L8 3Zm4 11v7m-5 0h10m1-7v4" />
+          </svg>
+        </button>
+        <button id="zoom" aria-label="Zoom room" title="Zoom room">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path class="expand" d="M14 4h6v6M20 4l-6 6M4 14v6h6M4 20l6-6" />
+            <path class="shrink" d="M20 10h-6V4m0 6 6-6M10 20v-6H4m6 0-6 6" />
+          </svg>
+        </button>
+      </nav>
+    </header>
+    <div id="style-popover" popover="auto" role="group" aria-label="Room style">
+      <section aria-label="Curtains, bedding and carpet">
+        <button data-palette="plum" aria-label="Mangosteen &amp; plum"></button>
+        <button data-palette="ivory" aria-label="Ivory &amp; chocolate"></button>
+      </section>
+      <section aria-label="Mountain view">
+        <button data-vista="ridge"><img alt="" /></button>
+        <button data-vista="lake"><img alt="" /></button>
+      </section>
+    </div>
+    <div id="discover">
+      <button class="pin" id="meet">Meet JamJam</button>
+      <button class="pin" id="listen">Play records</button>
+      <div id="tips">Drag to orbit <b>·</b> Choose Arrange to move furniture</div>
+    </div>
+    <span class="pin" id="cue" aria-hidden="true" hidden></span>
+    <button id="return" aria-label="Back to room" title="Back to room" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7" /></svg>
+    </button>
+    <section id="closeup" hidden>
+      <div id="greeting" hidden>
+        <strong id="cat-name">Meet JamJam</strong>
+        <button id="invite">Double-click JamJam to play</button>
+        <span id="cat-note" role="status"></span>
+      </div>
+      <div id="turntable" hidden>
+        <div id="transport">
+          <button id="arm" aria-label="Pause">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path class="start-disc" d="M7 4 20 12 7 20Z"/>
+              <path class="stop-disc" d="M8 5v14M16 5v14"/>
+            </svg>
+          </button>
+          <div id="records" role="group" aria-label="Choose a record"></div>
+          <button id="record-options" aria-label="Record options" title="Record options" aria-expanded="false" aria-controls="deck-actions">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path stroke-width="3" d="M5 12h.01M12 12h.01M19 12h.01"/></svg>
+          </button>
+        </div>
+        <div id="deck-actions" hidden>
+          <button id="lift"></button>
+          <button id="add-song">Add my songs</button>
+          <input hidden type="file" id="songs" multiple accept="audio/*,.m4a,.mp3,.wav,.ogg,.flac"/>
+          <button id="playlist" aria-expanded="false" aria-controls="link-form">Spotify playlist</button>
+          <form id="link-form" hidden>
+            <input type="url" aria-label="Spotify playlist link" placeholder="Spotify playlist link" required/>
+            <button>Save</button><a target="_blank" rel="noopener noreferrer" hidden>Open ↗</a>
+          </form>
+        </div>
+      </div>
+    </section>
+    <footer aria-label="Horizon">
+      <button id="play" aria-label="Play day">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path class="resume" d="M6 4 20 12 6 20Z" />
+          <path class="pause" d="M6 5h4v14H6zM14 5h4v14h-4z" />
+        </svg>
+      </button>
+      <div class="readout">
+        <output id="hour" for="clock" aria-live="off"></output><span id="phase"></span>
+      </div>
+      <div class="scrub">
+        <canvas id="arc" aria-hidden="true"></canvas
+        ><input id="clock" aria-label="Time of day" type="range" min="0" max="1439" step="1" />
+      </div>
+    </footer>
+    <aside id="room-panel" aria-labelledby="panel-name" hidden>
+      <div class="row">
+        <button id="back" aria-label="Back">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7" /></svg>
+        </button>
+        <h2 id="panel-name"></h2>
+        <button id="undo" title="Undo last change" aria-label="Undo last change">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 10h10a5 5 0 0 1 0 10h-4M9 5l-5 5 5 5" />
+          </svg></button
+        ><button id="close" aria-label="Close panel">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6" /></svg>
+        </button>
+      </div>
+      <div id="content"></div>
+    </aside>
+    <div id="status" role="status"></div>
+  </body>
+</html>
