@@ -5,10 +5,11 @@
     <meta name="referrer" content="no-referrer">
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="author" href="./audio-credits.txt" title="Toy bell by Deone_Howard, CC BY 3.0" />
     <title>between rooms</title>
     <link rel="icon" href="data:," />
-    <script type="module" crossorigin src="./assets/index-B-hmqk5R.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DDgdAon0.css">
+    <script type="module" crossorigin src="./assets/index-B_pgDGdy.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DnI6oPnQ.css">
   </head>
   <body>
     <main id="viewport" aria-label="3D bedroom"></main>
@@ -21,7 +22,7 @@
       <nav aria-label="Room tools">
         <button data-panel="furnish" class="furnish" aria-label="Arrange" aria-pressed="false" title="Arrange">
           <svg viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M3 12h18m-9-9v18M6 9l-3 3 3 3m12-6 3 3-3 3M9 6l3-3 3 3m-6 12 3 3 3-3" />
+            <path id="arrange-arrows" d="M3 12h18m-9-9v18M6 9l-3 3 3 3m12-6 3 3-3 3M9 6l3-3 3 3m-6 12 3 3 3-3" />
           </svg>
         </button>
         <button id="style-toggle" popovertarget="style-popover" aria-label="Room style" title="Room style">
@@ -70,7 +71,10 @@
     <div id="discover">
       <button class="pin" id="meet">Meet JamJam</button>
       <button class="pin" id="listen">Play records</button>
-      <div id="tips">Drag to orbit <b>·</b> Choose Arrange to move furniture</div>
+      <div id="tips">
+        Drag to orbit <b>·</b>
+        <span>Choose <svg viewBox="0 0 24 24" role="img" aria-label="Arrange"><use href="#arrange-arrows" /></svg> to move furniture</span>
+      </div>
     </div>
     <span class="pin" id="cue" aria-hidden="true" hidden></span>
     <button id="return" aria-label="Back to room" title="Back to room" hidden>
